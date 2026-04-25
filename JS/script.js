@@ -6,3 +6,4 @@ function math(numberone, numbertwo) {
 }
 
 math (30, 40)
+math (10, 50)
