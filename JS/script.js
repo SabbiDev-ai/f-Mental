@@ -1,9 +1,10 @@
-function math(numberone, numbertwo) {
-    let result = numberone * numbertwo 
+function DoDo(name, age) {
+
     
-    console.log(result);
+    console.log("Hello My Name Is " + name +" Me and my friend's had mental problem "+ " MY Age Is " + age);
     
 }
 
-math (30, 40)
-math (10, 50)
+DoDo ("Sila", "12")
+DoDo ("Piplu", "3")
+DoDo ("Sharifa", "50")
